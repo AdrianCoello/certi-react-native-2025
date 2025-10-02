@@ -5,6 +5,7 @@ import { CountdownTimer } from './components/CountdownTimer';
 import { MoodTracker } from './components/MoodTracker';
 import { SessionNotes } from './components/SessionNotes';
 import { TitleComponent } from './components/Title.module';
+import DemoHooks from './components/DemoHooks';
 export default function App() {
 
   const handleTimerFinish = useCallback(() => {
@@ -20,7 +21,8 @@ export default function App() {
           <CountdownTimer initialSeconds={400} onFinish={handleTimerFinish} />
           <SessionNotes />
         </section>
-
+        <hr />
+        <DemoHooks />
       </main>
     </div>
   );
